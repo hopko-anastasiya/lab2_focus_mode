@@ -1,0 +1,206 @@
+#app {
+    display: grid;
+    grid-template-columns: 1.55fr 0.45fr;
+    height: 100vh;
+}
+
+.main {
+    background-image: url(/src/assets/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 80px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 8px solid white;
+    box-shadow: inset 5px 10px 20px rgba(0,0,0,0.2);
+
+    &__top-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__bottom-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+    }
+
+    &__shape1 {
+        background-color: white;
+        mask-image: url('/src/assets/shapes/Vector1.svg');
+        mask-size: 100% 100%;
+        mask-repeat: no-repeat;
+        mask-position: top;
+        width: 500px;
+        height: 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: -2px;
+
+        &-wrapper {
+            filter: drop-shadow(0px 12px 10px rgba(0, 0, 0, 0.15));
+            display: inline-flex;
+        }
+    }
+
+    &__long {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 300px;
+        padding: 7px;
+        border-radius: 50px;
+
+        &-wrapper {
+            filter: drop-shadow(5px 12px 10px rgba(0, 0, 0, 0.15));
+            display: inline-flex;
+        }
+    }
+
+    &__block {
+        width: 500px;
+        height: 250px;
+        padding: 20px;
+        background-color: white;
+        border-radius: 50px;
+        margin-bottom: 20px;
+        margin-right: 20px;
+        position: relative;
+
+
+        &-wrapper {
+            filter: drop-shadow(7px 12px 10px rgba(0, 0, 0, 0.15));
+            display: inline-flex;
+        }
+    }
+
+    &__music{
+        &-btn{
+            border-radius: 50%;
+            background-color: $color-accent;
+            padding: 20px;
+            color: white;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            transition: all 0.3s ease;
+
+            svg {
+                width: 34px;
+                height: 34px;
+            }
+
+            &:hover {
+                background-color: darken($color: $color-accent, $amount: 5%);
+            }
+        }
+    }
+
+
+    &__shape2 {
+        background-color: white;
+        mask-image: url('/src/assets/shapes/Vector2.svg');
+        mask-size: 100% 100%;
+        mask-repeat: no-repeat;
+        width: 600px;
+        height: 500px;
+        margin-bottom: -5px;
+        margin-left: -5px;
+        display: flex;
+        align-items: end;
+        padding: 0 0 30px 20px;
+
+        &-wrapper {
+            filter: drop-shadow(10px 10px 10px rgba(0, 0, 0, 0.15));
+            display: inline-flex;
+        }
+
+        
+    }
+
+    &__timer {
+        background-color: rgba(230, 228, 237, 0.345);
+        border-radius: 50px;
+        display: flex;
+        height: 250px;
+        width: 350px;
+        position: relative;
+
+        &-btn {
+            border-radius: 50%;
+            background-color: $color-accent;
+            padding: 20px;
+            color: white;
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            transition: all 0.3s ease;
+
+            svg {
+                width: 34px;
+                height: 34px;
+            }
+
+            &:hover {
+                background-color: darken($color: $color-accent, $amount: 5%);
+            }
+        }
+
+        &-content {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+
+        }
+
+        &-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
+}
+
+.projects {
+    padding: 10px 20px;
+    &__bg {
+        background-color: rgba(230, 228, 237, 0.345);
+        border-radius: 50px;
+        display: flex;
+        height: 100%;
+        flex-direction: column;
+        padding: 40px;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__btn {
+        border-radius: 50%;
+        background-color: $color-accent;
+        color: white;
+        padding: 10px;
+
+        svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        &:hover {
+            background-color: darken($color: $color-accent, $amount: 5%);
+        }
+    }
+
+    &__list {
+        padding: 20px;
+    }
+}

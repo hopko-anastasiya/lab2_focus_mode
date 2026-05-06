@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lab2</title>
+    <link rel="stylesheet" href="./src/scss/main.scss" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app" class="layout-grid">
+      <main  class="main">
+        <div class="main__top-row">
+          <div class="main__long-wrapper">
+            <div class="main__long main__account">
+              <h2> cjejf</h2>
+            </div>
+          </div>
+          
+          <div class="main__shape1-wrapper">
+            <div class="main__shape1">
+              <h2> cjejf</h2>
+            </div>
+          </div>
+
+          <div class="main__long-wrapper">
+            <div class="main__long main__music">
+              <h2> cjejf</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="main__bottom-row">
+          <div class="main__shape2-wrapper">
+            <div class="main__shape2">
+
+              <div class="main__timer">
+                <button class="main__timer-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-alarm-clock-icon lucide-alarm-clock"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M6.38 18.7 4 21"/><path d="M17.64 18.67 20 21"/></svg>
+                </button>
+                <div class="main__timer-content">
+                  <h3 class="main__timer-header">Pomodoro</h3>
+                  <div class="main__timer-form">
+                    <div class="main__timer-form-group">
+                      <label for="work-time">Час роботи</label>
+                      <input type="number" id="work-time" value="25" min="1" max="60">
+                    </div>
+                    <div class="main__timer-form-group">
+                      <label for="short-break-time">Коротка перерва</label>
+                      <input type="number" id="short-break-time" value="5" min="1" max="30">
+                    </div>
+                    <div class="main__timer-form-group">
+                      <label for="long-break-time">Довга перерва</label>
+                      <input type="number" id="long-break-time" value="15" min="1" max="60">
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+              
+            </div>
+          </div>
+          <div class="main__block-wrapper">
+            <div class="main__block">
+              <button class="main__music-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-music-icon lucide-music"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+      <aside class="projects">
+        <div class="projects__bg">
+          <div class="projects__header">
+            <h2 class="projects__title">Проєкти</h2>
+            <button class="projects__btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus-icon lucide-plus"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+            </button>
+          </div>
+          <div class="projects__list">
+            <div class="project__card">
+
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </body>
+</html>
